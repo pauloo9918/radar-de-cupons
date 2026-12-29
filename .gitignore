@@ -1,0 +1,25 @@
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependências e build (o projeto não precisa, mas fica pronto)
+node_modules/
+dist/
+
+# Segredos: nunca commitar
+.env
+.env.*
+*.key
+*.pem
+
+# Coleta local / rascunhos
+scripts/*.local.json
+tmp/
+
+# Android
+android/app/src/main/assets/www/
+android/app/build/
+android/.gradle/
+*.keystore
