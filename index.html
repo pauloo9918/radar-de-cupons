@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar de Cupons — Mercado Livre, Amazon, Shopee, Growth, iFood, Magazine Luiza e Americanas</title>
+<meta name="description" content="Cupons das principais lojas do Brasil em um só lugar: código, desconto, regra e validade. Projeto aberto e gratuito.">
+<meta name="author" content="Paulo Brito">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#fff4e0">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="intro" id="intro" role="status" aria-label="Radar de Cupons">
+  <div class="intro-vidro">
+    <img class="intro-logo" src="assets/favicon.svg" alt="" width="96" height="96">
+    <p class="intro-nome">Radar de Cupons</p>
+  </div>
+</div>
+<header class="hero">
+  <div class="hero-inner">
+    <h1>Radar de Cupons</h1>
+    <p class="hero-sub">Os cupons de Mercado Livre, Amazon, Shopee, Growth, iFood, Magazine Luiza e Americanas em um só lugar, com código, regra e validade. Sem grupo de WhatsApp, sem enrolação.</p>
+    <div class="hero-stats glass" role="status">
+      <div><strong id="stat-total">–</strong><span>cupons no radar</span></div>
+      <div><strong>7</strong><span>lojas</span></div>
+      <div><strong id="stat-updated">–</strong><span>última atualização</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="aviso-exemplo" id="aviso-exemplo">
+    <strong>Confira na loja.</strong> Cupons coletados de fontes públicas em 29/12/2026. Cupom pode esgotar ou ser segmentado — confirme desconto, regra e validade no carrinho antes de pagar.
+  </div>
+
+  <section class="toolbar glass" aria-label="Buscar e filtrar cupons">
+    <label class="search">
+      <span class="sr-only">Buscar cupom</span>
+      <input id="busca" type="search" placeholder="Buscar por loja, desconto ou código…" autocomplete="off">
+    </label>
+    <div class="filtros" role="group" aria-label="Filtrar por loja">
+      <button type="button" class="filtro ativo" data-loja="todas">Todas</button>
+      <button type="button" class="filtro" data-loja="mercado-livre">Mercado Livre</button>
+      <button type="button" class="filtro" data-loja="amazon">Amazon</button>
+      <button type="button" class="filtro" data-loja="shopee">Shopee</button>
+      <button type="button" class="filtro" data-loja="growth">Growth</button>
+      <button type="button" class="filtro" data-loja="ifood">iFood</button>
+      <button type="button" class="filtro" data-loja="magazine-luiza">Magazine Luiza</button>
+      <button type="button" class="filtro" data-loja="americanas">Americanas</button>
+    </div>
+  </section>
+
+  <p class="resultado" id="resultado" role="status"></p>
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <p class="vazio" id="vazio" hidden>Nenhum cupom encontrado. Limpe a busca ou escolha outra loja.</p>
+</main>
+
+<footer>
+  <p>Radar de Cupons é um projeto de código aberto. Confira sempre a regra e a validade na loja antes de comprar — cupom pode acabar antes do prazo.</p>
+  <p>Quer ajudar? Adicione um cupom conferido em <code>data/coupons.json</code> e abra um pull request.</p>
+  <p class="assinatura">Feito por <strong>Paulo Brito</strong></p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden>Código copiado</div>
+<script src="assets/cupons-dados.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
