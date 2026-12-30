@@ -1,8 +1,114 @@
 /* Gerado de data/coupons.json — dados embutidos p/ funcionar offline no APK (file://). */
 window.RADAR_CUPONS = {
-  "_aviso": "Cupons públicos coletados em 29/12/2026 de fontes públicas. Cupom pode esgotar ou ser segmentado; confira regra, validade e desconto final na loja antes de pagar.",
-  "atualizado_em": "2026-12-29",
+  "_aviso": "Cupons públicos coletados em 30/12/2026 de fontes públicas. Cupom pode esgotar ou ser segmentado; confira regra, validade e desconto final na loja antes de pagar.",
+  "atualizado_em": "2026-12-30",
   "cupons": [
+    {
+      "id": "mercado-livre-ofertacomdesconto30",
+      "loja": "mercado-livre",
+      "loja_url": "https://www.mercadolivre.com.br",
+      "codigo": "OFERTACOMDESCONTO30",
+      "desconto": "30% OFF",
+      "titulo": "30% OFF em itens selecionados",
+      "regra": "Compras a partir de R$ 1 em itens selecionados, desconto limitado a R$ 500. Confira no carrinho; pode esgotar.",
+      "validade": "2027-01-01",
+      "fonte": "Fonte pública atualizada em 29/12/2026, Pelando em 30/12/2026",
+      "fonte_url": "https://www.pelando.com.br",
+      "conferido_em": "2026-12-30"
+    },
+    {
+      "id": "mercado-livre-economizamais25",
+      "loja": "mercado-livre",
+      "loja_url": "https://www.mercadolivre.com.br",
+      "codigo": "ECONOMIZAMAIS25",
+      "desconto": "25% OFF",
+      "titulo": "25% OFF em itens selecionados",
+      "regra": "Compras a partir de R$ 1 em itens selecionados, desconto limitado a R$ 500. Confira no carrinho; pode esgotar.",
+      "validade": "2027-01-08",
+      "fonte": "Fonte pública atualizada em 29/12/2026, Pelando em 30/12/2026",
+      "fonte_url": "https://www.pelando.com.br",
+      "conferido_em": "2026-12-30"
+    },
+    {
+      "id": "mercado-livre-ofertas22",
+      "loja": "mercado-livre",
+      "loja_url": "https://www.mercadolivre.com.br",
+      "codigo": "OFERTAS22",
+      "desconto": "22% OFF",
+      "titulo": "22% OFF em itens selecionados",
+      "regra": "Itens selecionados de vendedores participantes, desconto limitado a R$ 500. Confira no carrinho; pode esgotar.",
+      "validade": "2026-12-31",
+      "fonte": "Fonte pública atualizada em 29/12/2026, Pelando em 30/12/2026",
+      "fonte_url": "https://www.pelando.com.br",
+      "conferido_em": "2026-12-30"
+    },
+    {
+      "id": "amazon-app30-selecionados",
+      "loja": "amazon",
+      "loja_url": "https://www.amazon.com.br",
+      "codigo": "Resgatar no app",
+      "desconto": "30% OFF",
+      "titulo": "30% OFF em selecionados no app",
+      "regra": "Resgate no app da Amazon, sem código. Itens selecionados; confira no carrinho antes de pagar.",
+      "validade": "2026-12-30",
+      "fonte": "Fonte pública atualizada em 29/12/2026, Pelando em 30/12/2026",
+      "fonte_url": "https://www.pelando.com.br",
+      "conferido_em": "2026-12-30",
+      "sem_codigo": true
+    },
+    {
+      "id": "amazon-ventilar10",
+      "loja": "amazon",
+      "loja_url": "https://www.amazon.com.br",
+      "codigo": "VENTILAR10",
+      "desconto": "10% OFF",
+      "titulo": "10% OFF em ventiladores selecionados",
+      "regra": "Exclusivo no app, desconto limitado a R$ 100 por pedido, em ventilação selecionada.",
+      "validade": "2026-12-30",
+      "fonte": "Fonte pública atualizada em 29/12/2026, Pelando em 30/12/2026",
+      "fonte_url": "https://www.pelando.com.br",
+      "conferido_em": "2026-12-30"
+    },
+    {
+      "id": "amazon-15offceia",
+      "loja": "amazon",
+      "loja_url": "https://www.amazon.com.br",
+      "codigo": "15OFFCEIA",
+      "desconto": "15% OFF",
+      "titulo": "15% OFF em itens de ceia",
+      "regra": "Exclusivo para membros Prime, em seleção de itens para ceia. Confira no carrinho.",
+      "validade": "2026-12-31",
+      "fonte": "Fonte pública atualizada em 29/12/2026, Pelando em 30/12/2026",
+      "fonte_url": "https://www.pelando.com.br",
+      "conferido_em": "2026-12-30"
+    },
+    {
+      "id": "shopee-t0ptr3ndys",
+      "loja": "shopee",
+      "loja_url": "https://shopee.com.br",
+      "codigo": "T0PTR3NDYS",
+      "desconto": "R$ 20 OFF",
+      "titulo": "R$ 20 OFF na Shopee",
+      "regra": "Compras acima de R$ 60, quantidade limitada, sem data final informada.",
+      "validade": null,
+      "fonte": "Fonte pública atualizada em 29/12/2026, Pelando em 30/12/2026",
+      "fonte_url": "https://www.pelando.com.br",
+      "conferido_em": "2026-12-30"
+    },
+    {
+      "id": "shopee-full25",
+      "loja": "shopee",
+      "loja_url": "https://shopee.com.br",
+      "codigo": "Resgatar na conta/app",
+      "desconto": "25% OFF",
+      "titulo": "25% OFF em produtos FULL",
+      "regra": "Resgate na página de cupons da Shopee, sem código. Sem valor mínimo, desconto limitado a R$ 20, quantidade limitada.",
+      "validade": null,
+      "fonte": "Fonte pública atualizada em 29/12/2026, Pelando em 30/12/2026",
+      "fonte_url": "https://www.pelando.com.br",
+      "conferido_em": "2026-12-30",
+      "sem_codigo": true
+    },
     {
       "id": "mercado-livre-leveagora35",
       "loja": "mercado-livre",
@@ -77,9 +183,9 @@ window.RADAR_CUPONS = {
       "titulo": "R$ 70 OFF na Shopee",
       "regra": "Compras acima de R$ 350, quantidade limitada, sem data final informada.",
       "validade": null,
-      "fonte": "Ygor Freitas, conferido em 28/12/2026",
+      "fonte": "Fonte pública atualizada em 29/12/2026, Pelando em 30/12/2026",
       "fonte_url": "https://www.ygorfreitas.com.br/p/cupons-desconto-hoje.html",
-      "conferido_em": "2026-12-28"
+      "conferido_em": "2026-12-30"
     },
     {
       "id": "growth-imortal",

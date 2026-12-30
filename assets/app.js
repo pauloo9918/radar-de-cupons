@@ -63,8 +63,8 @@ function cartao(c) {
     <p class="regra">${esc(c.regra)}</p>
     <div class="picote" aria-hidden="true"></div>
     <div class="codigo-linha">
-      <span class="codigo" aria-label="Código do cupom">${esc(c.codigo)}</span>
-      <button type="button" class="copiar" data-codigo="${esc(c.codigo)}" aria-label="Copiar código ${esc(c.codigo)}">Copiar</button>
+      <span class="codigo" aria-label="${c.sem_codigo ? "Como pegar o cupom" : "Código do cupom"}">${esc(c.codigo)}</span>
+      ${c.sem_codigo ? "" : `<button type="button" class="copiar" data-codigo="${esc(c.codigo)}" aria-label="Copiar código ${esc(c.codigo)}">Copiar</button>`}
     </div>
     <p class="meta"><span class="${v.urgente ? "urgente" : ""}">${esc(v.texto)}</span>${lojaUrl ? `<a class="loja-link" href="${esc(lojaUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir o site da ${esc(loja.nome)}">${esc(lojaUrl.replace(/^https?:\/\/(www\.)?/, ""))} ↗</a>` : ""}</p>
   </article>`;
