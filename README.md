@@ -13,7 +13,7 @@
 
 </div>
 
-> 🎟️ **Cupons públicos coletados em 01/01/2027** de fontes públicas (Pelando, Promobit e canais públicos), com o link oficial da loja em cada cartão. Cupom pode esgotar ou ser segmentado: confira desconto, regra e validade na loja antes de pagar.
+> 🎟️ **Cupons públicos coletados em 02/01/2027** de fontes públicas (Pelando, Promobit e canais públicos), com o link oficial da loja em cada cartão. Cupom pode esgotar ou ser segmentado: confira desconto, regra e validade na loja antes de pagar.
 
 ## Por que existe
 

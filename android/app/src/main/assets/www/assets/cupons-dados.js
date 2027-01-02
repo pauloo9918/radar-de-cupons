@@ -1,20 +1,72 @@
 /* Gerado de data/coupons.json — dados embutidos p/ funcionar offline no APK (file://). */
 window.RADAR_CUPONS = {
-  "_aviso": "Cupons públicos coletados em 01/01/2027 de fontes públicas. Cupom pode esgotar ou ser segmentado; confira regra, validade e desconto final na loja antes de pagar.",
-  "atualizado_em": "2027-01-01",
+  "_aviso": "Cupons públicos coletados em 02/01/2027 de fontes públicas. Cupom pode esgotar ou ser segmentado; confira regra, validade e desconto final na loja antes de pagar.",
+  "atualizado_em": "2027-01-02",
   "cupons": [
     {
-      "id": "mercado-livre-selecaonoml30",
+      "id": "mercado-livre-melhoresprecos",
       "loja": "mercado-livre",
       "loja_url": "https://www.mercadolivre.com.br",
-      "codigo": "SELECAONOML30",
+      "codigo": "MELHORESPRECOS",
+      "desconto": "R$ 300 OFF",
+      "titulo": "R$ 300 OFF em tecnologia e eletrônicos",
+      "regra": "Compras acima de R$ 2.699 em tecnologia e eletrônicos selecionados. Confira no carrinho; pode esgotar.",
+      "validade": null,
+      "fonte": "Fonte pública conferida em 01/01/2027, válida hoje 02/01/2027",
+      "fonte_url": "https://promoos.com.br/cupons-de-hoje/",
+      "conferido_em": "2027-01-02"
+    },
+    {
+      "id": "mercado-livre-maisfertas35",
+      "loja": "mercado-livre",
+      "loja_url": "https://www.mercadolivre.com.br",
+      "codigo": "MAISOFERTAS35",
+      "desconto": "35% OFF",
+      "titulo": "35% OFF em itens selecionados",
+      "regra": "Produtos selecionados, desconto limitado a R$ 500. Confira no carrinho; pode esgotar.",
+      "validade": null,
+      "fonte": "Fonte pública conferida em 01/01/2027, válida hoje 02/01/2027",
+      "fonte_url": "https://promoos.com.br/cupons-de-hoje/",
+      "conferido_em": "2027-01-02"
+    },
+    {
+      "id": "mercado-livre-correaquinoml",
+      "loja": "mercado-livre",
+      "loja_url": "https://www.mercadolivre.com.br",
+      "codigo": "CORREAQUINOML",
       "desconto": "30% OFF",
-      "titulo": "30% OFF em seleção do Mercado Livre",
-      "regra": "Compras a partir de R$ 1 em produtos participantes, desconto limitado a R$ 500. Confira no carrinho; pode esgotar.",
-      "validade": "2027-01-01",
-      "fonte": "Fonte pública dos últimos 7 dias",
-      "fonte_url": "https://bsky.app/profile/radardeoferta.bsky.social/post/3n5ch3bukzd2v",
-      "conferido_em": "2027-01-01"
+      "titulo": "30% OFF em produtos selecionados",
+      "regra": "Produtos selecionados; mínimo, teto e validade aparecem no carrinho. Confira antes de pagar; pode esgotar.",
+      "validade": null,
+      "fonte": "Fonte pública conferida em 01/01/2027",
+      "fonte_url": "https://www.entrandoemorbita.com.br/cupons-do-dia-01-01-2027-como-usar",
+      "conferido_em": "2027-01-02"
+    },
+    {
+      "id": "amazon-brinquedos",
+      "loja": "amazon",
+      "loja_url": "https://www.amazon.com.br",
+      "codigo": "BRINQUEDOS",
+      "desconto": "30% OFF",
+      "titulo": "30% OFF em Jogos e Brinquedos no app",
+      "regra": "Válido apenas no app Amazon, em itens participantes. Confira no carrinho.",
+      "validade": "2027-01-02",
+      "fonte": "Fonte pública conferida em 01/01/2027, válida até hoje 02/01/2027",
+      "fonte_url": "https://promoos.com.br/cupons-de-hoje/",
+      "conferido_em": "2027-01-02"
+    },
+    {
+      "id": "shopee-primeiracompra",
+      "loja": "shopee",
+      "loja_url": "https://shopee.com.br",
+      "codigo": "PRIMEIRACOMPRA",
+      "desconto": "30% OFF",
+      "titulo": "30% OFF na Shopee",
+      "regra": "Valor mínimo e produtos participantes aparecem no carrinho. Confira antes de pagar.",
+      "validade": null,
+      "fonte": "Fonte pública conferida em 01/01/2027, válida hoje 02/01/2027",
+      "fonte_url": "https://promoos.com.br/cupons-de-hoje/",
+      "conferido_em": "2027-01-02"
     },
     {
       "id": "mercado-livre-soeconomia25",
@@ -53,32 +105,6 @@ window.RADAR_CUPONS = {
       "validade": "2027-02-05",
       "fonte": "Fonte pública dos últimos 2 dias",
       "fonte_url": "https://bsky.app/profile/alertadepromo01.bsky.social/post/3n5ucoyx46t2v",
-      "conferido_em": "2027-01-01"
-    },
-    {
-      "id": "amazon-cc15",
-      "loja": "amazon",
-      "loja_url": "https://www.amazon.com.br",
-      "codigo": "CC15",
-      "desconto": "15% OFF",
-      "titulo": "15% OFF em Casa & Cozinha para Prime",
-      "regra": "Exclusivo para membros Prime, em itens de Casa & Cozinha. Confira no carrinho.",
-      "validade": "2027-01-01",
-      "fonte": "Fonte pública dos últimos 3 dias",
-      "fonte_url": "https://bsky.app/profile/descontoseaqui.bsky.social/post/3n5tctwzbpf2v",
-      "conferido_em": "2027-01-01"
-    },
-    {
-      "id": "amazon-tech",
-      "loja": "amazon",
-      "loja_url": "https://www.amazon.com.br",
-      "codigo": "TECH",
-      "desconto": "10% OFF",
-      "titulo": "10% OFF em Acessórios Tech no app",
-      "regra": "Válido apenas nos itens da seleção, em compras no app Amazon. Confira no carrinho.",
-      "validade": "2027-01-01",
-      "fonte": "Fonte pública dos últimos 3 dias",
-      "fonte_url": "https://bsky.app/profile/economizabrasil.bsky.social/post/3n5tcs5fvqg2x",
       "conferido_em": "2027-01-01"
     },
     {
@@ -173,20 +199,6 @@ window.RADAR_CUPONS = {
       "conferido_em": "2026-12-31"
     },
     {
-      "id": "shopee-nubank20-11",
-      "loja": "shopee",
-      "loja_url": "https://shopee.com.br",
-      "codigo": "Resgatar na conta/app",
-      "desconto": "R$ 20 OFF",
-      "titulo": "R$ 20 OFF com cartão Nubank (campanha 1.1)",
-      "regra": "Compras acima de R$ 69 pagando com cartão de crédito Nubank. Resgate na conta e use hoje na campanha 1.1 (01/01/2027); quantidade limitada.",
-      "validade": null,
-      "fonte": "Pelando em 31/12/2026",
-      "fonte_url": "https://www.pelando.com.br/d/cc-nubank-rdollar20-off-acima-de-rdollar69-resgate-e-use-dia-11-31-dez-2026-9f9d778c",
-      "conferido_em": "2027-01-01",
-      "sem_codigo": true
-    },
-    {
       "id": "shopee-n4t4l3sp3c14l",
       "loja": "shopee",
       "loja_url": "https://shopee.com.br",
@@ -211,19 +223,6 @@ window.RADAR_CUPONS = {
       "fonte": "Fonte pública atualizada em 30/12/2026, Pelando em 31/12/2026",
       "fonte_url": "https://www.ygorfreitas.com.br/p/cupons-desconto-hoje.html",
       "conferido_em": "2026-12-31"
-    },
-    {
-      "id": "mercado-livre-ofertacomdesconto30",
-      "loja": "mercado-livre",
-      "loja_url": "https://www.mercadolivre.com.br",
-      "codigo": "OFERTACOMDESCONTO30",
-      "desconto": "30% OFF",
-      "titulo": "30% OFF em itens selecionados",
-      "regra": "Compras a partir de R$ 1 em itens selecionados, desconto limitado a R$ 500. Confira no carrinho; pode esgotar.",
-      "validade": "2027-01-01",
-      "fonte": "Fonte pública atualizada em 29/12/2026, Pelando em 30/12/2026",
-      "fonte_url": "https://www.pelando.com.br",
-      "conferido_em": "2026-12-30"
     },
     {
       "id": "mercado-livre-economizamais25",
